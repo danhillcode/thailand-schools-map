@@ -73,6 +73,28 @@ function getStoredEmail() {
 // Store email
 function storeEmail(email) {
   localStorage.setItem('userEmail', email);
+  // Send email to Google Sheet
+  logEmailToSheet(email);
+}
+
+// Log email to Google Sheet
+async function logEmailToSheet(email) {
+  const webhookURL = 'YOUR_GOOGLE_APPS_SCRIPT_URL'; // Replace with your webhook URL
+
+  try {
+    await fetch(webhookURL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: email,
+        timestamp: new Date().toISOString()
+      })
+    });
+  } catch (error) {
+    console.log('Email logging failed:', error);
+    // Fail silently - don't interrupt user experience
+  }
 }
 
 // Show email capture modal
