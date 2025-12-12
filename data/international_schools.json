@@ -1,0 +1,114 @@
+[
+  {
+    "name": "KIS International School Reignwood Park",
+    "city": "Bangkok",
+    "curriculum": "IB (Full Continuum)",
+    "website": "https://www.kis.ac.th",
+    "lat": 13.8289,
+    "lng": 100.6723
+  },
+  {
+    "name": "Panyaden International School",
+    "city": "Chiang Mai",
+    "curriculum": "British & IB Diploma",
+    "website": "http://www.panyaden.ac.th",
+    "lat": 18.711,
+    "lng": 98.981
+  },
+  {
+    "name": "Regents International School Pattaya",
+    "city": "Pattaya",
+    "curriculum": "IB, IGCSE, A-Level",
+    "website": "https://www.regents-pattaya.com",
+    "lat": 12.905,
+    "lng": 100.948
+  },
+  {
+    "name": "International School Bangkok (ISB)",
+    "city": "Bangkok",
+    "curriculum": "IB, American",
+    "website": "https://www.isb.ac.th",
+    "lat": 13.912,
+    "lng": 100.549
+  },
+  {
+    "name": "St Andrews International School Bangkok",
+    "city": "Bangkok",
+    "curriculum": "IB, British",
+    "website": "https://www.nordangliaeducation.com/our-schools/thailand/st-andrews-bangkok",
+    "lat": 13.726,
+    "lng": 100.557
+  },
+  {
+    "name": "St Andrews International School Green Valley",
+    "city": "Rayong",
+    "curriculum": "IB, British",
+    "website": "https://www.nordangliaeducation.com/our-schools/thailand/st-andrews-green-valley",
+    "lat": 12.653,
+    "lng": 101.222
+  },
+  {
+    "name": "UWC Thailand International School",
+    "city": "Phuket",
+    "curriculum": "IB (Continuum)",
+    "website": "https://www.uwcthailand.ac.th",
+    "lat": 8.023,
+    "lng": 98.33
+  },
+  {
+    "name": "Garden International School",
+    "city": "Rayong",
+    "curriculum": "IB, British",
+    "website": "https://www.gardenrayong.com",
+    "lat": 12.622,
+    "lng": 101.286
+  },
+  {
+    "name": "KIS International School",
+    "city": "Bangkok",
+    "curriculum": "IB (Full Continuum)",
+    "website": "https://www.kis.ac.th",
+    "lat": 13.751,
+    "lng": 100.581
+  },
+  {
+    "name": "Canadian International School of Thailand (CIST)",
+    "city": "Bangkok",
+    "curriculum": "IB (PYP/MYP)",
+    "website": "https://www.cist.ac.th",
+    "lat": 13.723,
+    "lng": 100.575
+  },
+  {
+    "name": "Wells International School",
+    "city": "Bangkok",
+    "curriculum": "IB, American",
+    "website": "https://www.wells.ac.th",
+    "lat": 13.719,
+    "lng": 100.568
+  },
+  {
+    "name": "Ascot International School",
+    "city": "Bangkok",
+    "curriculum": "IB (Full Continuum)",
+    "website": "https://ascot.ac.th",
+    "lat": 13.772,
+    "lng": 100.699
+  },
+  {
+    "name": "British International School Phuket",
+    "city": "Phuket",
+    "curriculum": "British, IB",
+    "website": "https://www.bisphuket.ac.th",
+    "lat": 7.949,
+    "lng": 98.339
+  },
+  {
+    "name": "St Andrews International School Sukhumvit 107",
+    "city": "Bangkok",
+    "curriculum": "IB, British",
+    "website": "https://www.nordangliaeducation.com/our-schools/thailand/st-andrews-sukhumvit-107",
+    "lat": 13.689,
+    "lng": 100.607
+  }
+]
