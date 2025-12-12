@@ -79,7 +79,7 @@ function storeEmail(email) {
 
 // Log email to Google Sheet
 async function logEmailToSheet(email) {
-  const webhookURL = 'YOUR_GOOGLE_APPS_SCRIPT_URL'; // Replace with your webhook URL
+  const webhookURL = 'https://script.google.com/macros/s/AKfycbxk73okuJ7YOdkZeRr7glZQjCa2F1KUHy9t72C1i800Wyz3C5tILEidlVhtGznBAsMCrA/exec';
 
   try {
     await fetch(webhookURL, {
